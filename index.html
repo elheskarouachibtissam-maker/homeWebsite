@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amine Karouach — Decoration, Painting &amp; Renovation</title>
+  <meta name="description" content="Luxury interior &amp; exterior transformation studio. Decoration, painting, ceiling design, wall finishes, renovation and home maintenance — transforming houses into beautiful homes.">
+  <meta name="theme-color" content="#ECDFCE">
+  <meta property="og:title" content="Amine Karouach — Transforming Houses Into Beautiful Homes">
+  <meta property="og:description" content="Professional decoration, painting, renovation, and complete home transformation — interior and exterior.">
+  <meta property="og:type" content="website">
+  <!-- og:image must become an absolute URL once the site is hosted -->
+  <meta property="og:image" content="assets/after.webp">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233F2B12'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='26' fill='%23ECDFCE' text-anchor='middle'%3EA%C2%B7K%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Manrope:wght@300;400;500;600&family=Cairo:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#page" data-i18n="a11y.skip">Skip to content</a>
+
+  <!-- Loader -->
+  <div id="loader" aria-hidden="true">
+    <span class="loader-brand">Amine Karouach</span>
+    <span class="loader-rule"><span id="loader-bar"></span></span>
+    <span id="loader-percent">0</span>
+  </div>
+
+  <!-- Fixed header -->
+  <header class="site-header is-over-hero" id="site-header">
+    <a class="wordmark" href="#top" aria-label="Amine Karouach — home">
+      <span class="wordmark-mark" aria-hidden="true">AK</span>
+      <span class="wordmark-text">
+        <span class="wordmark-name">Amine Karouach</span>
+        <span class="wordmark-sub" data-i18n="brand.sub">Decoration &amp; Renovation</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#top" data-i18n="nav.home">Home</a>
+      <a href="#why" data-i18n="nav.about">About</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-tel" href="tel:+212662271092" aria-label="Call 06 62 27 10 92">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Select language">
+        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
+      </div>
+      <a class="header-cta" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project." data-i18n="cta.freeConsultation">Free Consultation</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile overlay menu -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#top" data-i18n="nav.home">Home</a>
+      <a href="#why" data-i18n="nav.about">About</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <div class="lang-switch lang-switch-menu" role="group" aria-label="Select language">
+        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
+      </div>
+      <a class="mobile-menu-cta" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project." data-i18n="cta.getFreeConsultation">Get Free Consultation</a>
+    </nav>
+  </div>
+
+  <!-- ACT I — Hero stage (sticky canvas scrub) -->
+  <div id="hero-stage">
+    <div class="hero-sticky" id="top">
+      <img class="hero-poster" src="assets/poster.webp" alt="" aria-hidden="true">
+      <div class="canvas-wrap" aria-hidden="true">
+        <canvas id="canvas"></canvas>
+        <div class="canvas-veil"></div>
+      </div>
+
+      <section class="hero-intro" aria-label="Introduction">
+        <img class="hero-cover" src="assets/hero-cover.webp" alt="Luxury penthouse living room with sculpted cove-lit ceiling and panoramic city view" fetchpriority="high">
+        <div class="hero-cover-veil" aria-hidden="true"></div>
+        <div class="hero-intro-content">
+          <p class="hero-eyebrow"><span class="eyebrow-text" data-i18n="hero.eyebrow">Est. Craftsmanship</span><span class="eyebrow-rule"></span></p>
+          <h1 class="hero-heading">
+            <span class="line"><span class="line-inner" data-i18n-html="hero.line1">Transforming</span></span>
+            <span class="line"><span class="line-inner" data-i18n-html="hero.line2">Houses Into</span></span>
+            <span class="line"><span class="line-inner" data-i18n-html="hero.line3"><em>Beautiful</em> Homes</span></span>
+          </h1>
+          <p class="hero-sub" data-i18n-html="hero.sub">Professional decoration, painting, renovation,<br>and complete home transformation.</p>
+          <div class="cta-row">
+            <a class="cta-button cta-primary cta-on-photo" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project."><span data-i18n="cta.getFreeConsultation">Get Free Consultation</span> <span class="cta-arrow" aria-hidden="true">→</span></a>
+            <a class="cta-button cta-ghost" href="#projects"><span data-i18n="cta.exploreWork">Explore Our Work</span> <span class="cta-arrow" aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero-tagline-mobile" data-i18n="tagline">Decoration • Painting • Renovation</p>
+        </div>
+      </section>
+
+      <p class="hero-locations" aria-hidden="true" data-i18n="locations">Larache &nbsp;•&nbsp; Serving All of Morocco</p>
+
+      <div class="hero-beat beat-a align-left" aria-hidden="true">
+        <p class="beat-label" data-i18n="beatA.label">The Craft</p>
+        <p class="beat-heading" data-i18n="beatA.heading">Every surface, considered.</p>
+        <p class="beat-body" data-i18n="beatA.body">Façades, walls, ceilings, woodwork, light — we treat each one as part of a single composition, not a checklist.</p>
+      </div>
+      <div class="hero-beat beat-b align-right" aria-hidden="true">
+        <p class="beat-label" data-i18n="beatB.label">The Transformation</p>
+        <p class="beat-heading" data-i18n="beatB.heading">Watch a house become a home.</p>
+        <p class="beat-body" data-i18n="beatB.body">What you're scrolling through is a real project — from bare rooms to finished light.</p>
+      </div>
+      <div class="hero-beat beat-c align-left" aria-hidden="true">
+        <p class="beat-label" data-i18n="beatC.label">The Reveal</p>
+        <p class="beat-heading" data-i18n="beatC.heading">This is the after.</p>
+        <p class="beat-body" data-i18n="beatC.body">And it started exactly where your home is now.</p>
+        <a class="beat-link" href="#before-after" tabindex="-1" data-i18n="beatC.link">See the proof ↓</a>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span class="scroll-text" data-i18n="hero.scroll">Scroll to Discover</span>
+        <span class="scroll-arrow">↓</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACT II — Editorial flow -->
+  <main id="page">
+
+    <!-- Marquee A — the handoff sheet -->
+    <div class="marquee-band marquee-a" aria-hidden="true">
+      <p class="marquee-text" data-i18n-marquee="marqueeA" data-msep=" • " data-mrep="2">Renovation&nbsp;•&nbsp;Painting&nbsp;•&nbsp;Decoration&nbsp;•&nbsp;Renovation&nbsp;•&nbsp;Painting&nbsp;•&nbsp;Decoration&nbsp;•&nbsp;</p>
+    </div>
+
+    <!-- 002 Before & After -->
+    <section class="section section-ivory" id="before-after" data-animation="clip-reveal">
+      <div class="section-head ba-head">
+        <div class="ba-head-text">
+          <p class="section-label"><span class="label-rule"></span><span data-i18n="ba.label">002 / Before &amp; After</span></p>
+          <h2 class="section-heading" data-i18n-html="ba.heading">The same four walls, <em>reimagined</em>.</h2>
+        </div>
+        <p class="section-body" data-i18n="ba.body">Drag the handle. The left side is the day we arrived; the right side is the day we handed back the keys. Nothing here is retouched — these are two frames from the film above.</p>
+      </div>
+      <div class="ba-frame" style="--ba: 50%">
+        <img class="ba-img" src="assets/before.webp" alt="Living space before renovation — bare damaged walls and debris">
+        <div class="ba-after-clip" aria-hidden="true">
+          <img class="ba-img" src="assets/after.webp" alt="">
+        </div>
+        <div class="ba-handle" role="slider" tabindex="0" aria-label="Compare before and after renovation"
+             aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <span class="ba-knob" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg>
+          </span>
+        </div>
+        <span class="ba-chip ba-chip-before" aria-hidden="true" data-i18n="ba.before">Before</span>
+        <span class="ba-chip ba-chip-after" aria-hidden="true" data-i18n="ba.after">After</span>
+      </div>
+      <p class="section-note ba-caption" data-i18n="ba.caption">Actual project footage — living room, complete renovation.</p>
+    </section>
+
+    <!-- 003 Services — Sand plate -->
+    <section class="section plate plate-sand" id="services" data-animation="stagger-up">
+      <div class="services-grid">
+        <div class="services-intro">
+          <p class="section-label"><span class="label-rule"></span><span data-i18n="services.label">003 / What We Do</span></p>
+          <h2 class="section-heading" data-i18n="services.heading">Six crafts. One standard.</h2>
+          <p class="section-body" data-i18n="services.body">Whatever your home needs — inside or out — it is handled by one team, one point of contact, and one definition of finished.</p>
+          <div class="cta-row">
+            <a class="cta-button cta-primary" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project."><span data-i18n="cta.getFreeConsultation">Get Free Consultation</span> <span class="cta-arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <ul class="service-rows">
+          <li class="service-row">
+            <span class="service-index" aria-hidden="true">01</span>
+            <div class="service-text">
+              <h3 class="service-title" data-i18n="svc1.title">Decoration</h3>
+              <p class="service-desc" data-i18n="svc1.desc">Furnishing, styling, and finishing touches that make a room feel inevitable — as if it could never have been any other way.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service-row">
+            <span class="service-index" aria-hidden="true">02</span>
+            <div class="service-text">
+              <h3 class="service-title" data-i18n="svc2.title">Painting</h3>
+              <p class="service-desc" data-i18n="svc2.desc">Flawless interior and exterior paintwork — from salon walls to façades — in carefully matched tones, applied by hands that respect clean lines.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service-row">
+            <span class="service-index" aria-hidden="true">03</span>
+            <div class="service-text">
+              <h3 class="service-title" data-i18n="svc3.title">Ceiling Design</h3>
+              <p class="service-desc" data-i18n="svc3.desc">Sculpted gypsum, coffers, and cove lighting that draw the eye upward and change how a room holds light.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service-row">
+            <span class="service-index" aria-hidden="true">04</span>
+            <div class="service-text">
+              <h3 class="service-title" data-i18n="svc4.title">Wall Finishes</h3>
+              <p class="service-desc" data-i18n="svc4.desc">Textured plasters, decorative panels, and specialty coatings — depth and character you can feel.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service-row">
+            <span class="service-index" aria-hidden="true">05</span>
+            <div class="service-text">
+              <h3 class="service-title" data-i18n="svc5.title">Renovation</h3>
+              <p class="service-desc" data-i18n="svc5.desc">Full transformations, exterior and interior, from structure to styling — managed end to end with a single timeline and a single promise.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">→</span>
+          </li>
+          <li class="service-row">
+            <span class="service-index" aria-hidden="true">06</span>
+            <div class="service-text">
+              <h3 class="service-title" data-i18n="svc6.title">Home Maintenance</h3>
+              <p class="service-desc" data-i18n="svc6.desc">Ongoing care to keep every finish as perfect as the day of the reveal.</p>
+            </div>
+            <span class="service-arrow" aria-hidden="true">→</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 004 Featured Projects -->
+    <section class="section section-ivory" id="projects" data-animation="scale-up">
+      <div class="projects-head">
+        <p class="section-label"><span class="label-rule"></span><span data-i18n="projects.label">004 / Selected Work</span></p>
+        <h2 class="section-heading" data-i18n-html="projects.heading">Spaces we're proud to <em>sign</em>.</h2>
+        <a class="cta-button cta-see-all" href="spaces.html"><span data-i18n="cta.seeAllSpaces">See All Spaces</span> <span class="cta-arrow" aria-hidden="true">→</span></a>
+      </div>
+      <div class="projects-mosaic">
+        <figure class="project-item">
+          <div class="project-media">
+            <img src="assets/proj-houseSeat.webp" alt="Finished living room with curved sofa and warm wood detailing" loading="lazy">
+          </div>
+          <figcaption>
+            <span class="project-title">Salon Lumière</span>
+            <span class="project-meta" data-i18n="proj1.meta">Living Room · Complete Renovation</span>
+          </figcaption>
+        </figure>
+        <figure class="project-item">
+          <div class="project-media">
+            <img src="assets/proj-villa-anfa.webp" alt="Villa Anfa at dusk — sunken exterior lounge with fire feature and lit façade" loading="lazy">
+          </div>
+          <figcaption>
+            <span class="project-title">Villa Anfa</span>
+            <span class="project-meta" data-i18n="proj2.meta">Exterior · Façade &amp; Outdoor Living</span>
+          </figcaption>
+        </figure>
+        <figure class="project-item">
+          <div class="project-media">
+            <img src="assets/proj-kitchen.webp" alt="Modern kitchen with custom cabinetry and stone surfaces" loading="lazy">
+          </div>
+          <figcaption>
+            <span class="project-title">Appartement Gauthier</span>
+            <span class="project-meta" data-i18n="proj3.meta">Kitchen · Cabinetry &amp; Finishes</span>
+          </figcaption>
+        </figure>
+        <figure class="project-item">
+          <div class="project-media">
+            <img src="assets/proj-showerRoom.webp" alt="Renovated bathroom with walk-in shower and tiled walls" loading="lazy">
+          </div>
+          <figcaption>
+            <span class="project-title">Riad Oasis</span>
+            <span class="project-meta" data-i18n="proj4.meta">Bathroom · Tiling &amp; Wall Finishes</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 005 Why Choose Us — Espresso plate -->
+    <section class="section plate plate-espresso" id="why" data-animation="fade-up">
+      <p class="section-label"><span class="label-rule"></span><span data-i18n="why.label">005 / Why Amine</span></p>
+      <h2 class="section-heading" data-i18n-html="why.heading">Chosen for the <em>finish</em>. Kept for the trust.</h2>
+      <div class="stats-grid">
+        <div class="stat">
+          <p class="stat-figure"><span class="stat-number" data-value="15" data-decimals="0">0</span><span class="stat-suffix" data-i18n="stat1.suffix">+ years</span></p>
+          <h3 class="stat-title" data-i18n="stat1.title">Experienced Team</h3>
+          <p class="stat-line" data-i18n="stat1.line">Craftsmen who have seen every wall, ceiling, and surprise a home can offer.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-figure"><span class="stat-number" data-value="200" data-decimals="0">0</span><span class="stat-suffix" data-i18n="stat2.suffix">+ rooms</span></p>
+          <h3 class="stat-title" data-i18n="stat2.title">Premium Finishes</h3>
+          <p class="stat-line" data-i18n="stat2.line">Transformed with materials we'd put in our own homes — never almost-right.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-figure"><span class="stat-number" data-value="6" data-decimals="0">0</span><span class="stat-suffix" data-i18n="stat3.suffix">trades</span></p>
+          <h3 class="stat-title" data-i18n="stat3.title">Complete Solutions</h3>
+          <p class="stat-line" data-i18n="stat3.line">Decoration to maintenance under one roof. One call, one team, one standard.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-figure"><span class="stat-number" data-value="98" data-decimals="0">0</span><span class="stat-suffix" data-i18n="stat4.suffix">% on time</span></p>
+          <h3 class="stat-title" data-i18n="stat4.title">Fast Delivery</h3>
+          <p class="stat-line" data-i18n="stat4.line">We agree on a date at the start — and we keep it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 006 Process — pinned -->
+    <section class="section section-ivory" id="process" data-animation="rotate-in">
+      <div class="process-stage">
+        <div class="process-left" aria-hidden="true">
+          <div class="process-num">
+            <span class="num num-1 is-current">01</span>
+            <span class="num num-2">02</span>
+            <span class="num num-3">03</span>
+            <span class="num num-4">04</span>
+          </div>
+          <span class="process-rule"><span class="process-rule-fill"></span></span>
+        </div>
+        <div class="process-right">
+          <p class="section-label"><span class="label-rule"></span><span data-i18n="process.label">006 / The Method</span></p>
+          <h2 class="sr-only" data-i18n="process.srHeading">Our process</h2>
+          <div class="process-steps">
+            <div class="process-step is-current" data-step="1">
+              <span class="step-index" aria-hidden="true">01</span>
+              <h3 class="step-title" data-i18n="step1.title">Consultation</h3>
+              <p class="step-body" data-i18n="step1.body">We visit, we listen, we measure. You talk about how you want to live; we take notes on everything — free, and without obligation.</p>
+            </div>
+            <div class="process-step" data-step="2">
+              <span class="step-index" aria-hidden="true">02</span>
+              <h3 class="step-title" data-i18n="step2.title">Planning</h3>
+              <p class="step-body" data-i18n="step2.body">Palettes, materials, finishes, and a fixed timeline — agreed on paper before a single brush is lifted.</p>
+            </div>
+            <div class="process-step" data-step="3">
+              <span class="step-index" aria-hidden="true">03</span>
+              <h3 class="step-title" data-i18n="step3.title">Execution</h3>
+              <p class="step-body" data-i18n="step3.body">Our team works clean, precise, and on schedule. Dust sheets down every morning, site swept every evening.</p>
+            </div>
+            <div class="process-step" data-step="4">
+              <span class="step-index" aria-hidden="true">04</span>
+              <h3 class="step-title" data-i18n="step4.title">Final Reveal</h3>
+              <p class="step-body" data-i18n="step4.body">We walk you through your home room by room — and we don't call it finished until you do.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee B -->
+    <div class="marquee-band marquee-b" aria-hidden="true">
+      <p class="marquee-text marquee-outline" data-i18n-marquee="marqueeB" data-msep=" — " data-mrep="3">Beautiful Homes — Beautiful Homes — Beautiful Homes —&nbsp;</p>
+    </div>
+
+    <!-- 007 Testimonials — Sand plate -->
+    <section class="section plate plate-sand" id="testimonials" data-animation="slide-left">
+      <div class="testimonials-grid">
+        <div class="testimonials-media">
+          <img src="assets/comments.webp" alt="Finished luxury living room with a curved sofa, marble feature wall and designer lighting" loading="lazy">
+          <span class="quote-glyph" aria-hidden="true">&#8220;</span>
+        </div>
+        <div class="testimonials-col">
+          <p class="section-label"><span class="label-rule"></span><span data-i18n="testimonials.label">007 / Kind Words</span></p>
+          <h2 class="sr-only" data-i18n="testimonials.srHeading">What our clients say</h2>
+          <blockquote class="quote">
+            <p class="quote-text" data-i18n="quote1.text">They didn't just paint our apartment — they understood it. Every tone they suggested made the rooms feel larger and softer at once.</p>
+            <footer><cite class="quote-name">Yasmine B.</cite><span class="quote-meta" data-i18n="quote1.meta">Apartment Repaint &amp; Decoration</span></footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p class="quote-text" data-i18n="quote2.text">The renovation finished on the exact day they promised. I didn't think that happened in real life.</p>
+            <footer><cite class="quote-name">Karim &amp; Salma E.</cite><span class="quote-meta" data-i18n="quote2.meta">Complete Home Renovation</span></footer>
+          </blockquote>
+          <blockquote class="quote">
+            <p class="quote-text" data-i18n="quote3.text">The ceiling work is the first thing every guest mentions. It changed the entire character of our salon.</p>
+            <footer><cite class="quote-name">Mounia T.</cite><span class="quote-meta" data-i18n="quote3.meta">Ceiling Design · Villa</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 008 Contact — Walnut plate -->
+    <section class="section plate plate-walnut" id="contact" data-animation="clip-reveal" data-persist="true">
+      <p class="section-label"><span class="label-rule"></span><span data-i18n="contact.label">008 / Begin</span></p>
+      <h2 class="section-heading" data-i18n-html="contact.heading">Let's begin with a <em>conversation</em>.</h2>
+      <p class="section-body" data-i18n="contact.body">Tell us about your home — a room, a façade, a ceiling, or everything at once. The first consultation is free, at your place, with no obligation.</p>
+      <a class="contact-phone" href="tel:+212662271092">06&nbsp;62&nbsp;27&nbsp;10&nbsp;92</a>
+      <div class="cta-row">
+        <a class="cta-button cta-primary cta-on-dark" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project."><span data-i18n="cta.getFreeConsultation">Get Free Consultation</span> <span class="cta-arrow" aria-hidden="true">→</span></a>
+        <a class="cta-button cta-secondary cta-secondary-dark" href="tel:+212662271092" data-i18n="cta.callNow">Call Now</a>
+      </div>
+      <p class="section-note reassure" data-i18n="reassure">Replies within the day · 7 days a week</p>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="footer-logo" href="#top" aria-label="Amine Karouach — home">
+            <span class="footer-mark" aria-hidden="true">AK</span>
+            <span class="footer-wordmark">Amine Karouach</span>
+          </a>
+          <p class="footer-tagline" data-i18n="tagline">Decoration • Painting • Renovation</p>
+          <p class="footer-blurb" data-i18n="footer.blurb">Transforming houses into beautiful homes — interior and exterior. A single team for decoration, painting, ceilings, wall finishes, renovation and complete home transformation.</p>
+          <p class="footer-locations" data-i18n="locations">Larache &nbsp;•&nbsp; Serving All of Morocco</p>
+        </div>
+
+        <nav class="footer-col" aria-label="Explore">
+          <h3 class="footer-heading" data-i18n="footer.exploreHeading">Explore</h3>
+          <a href="#top" data-i18n="nav.home">Home</a>
+          <a href="#why" data-i18n="nav.about">About</a>
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <nav class="footer-col" aria-label="Services">
+          <h3 class="footer-heading" data-i18n="footer.servicesHeading">Services</h3>
+          <a href="#services" data-i18n="svc1.title">Decoration</a>
+          <a href="#services" data-i18n="svc2.title">Painting</a>
+          <a href="#services" data-i18n="svc3.title">Ceiling Design</a>
+          <a href="#services" data-i18n="svc4.title">Wall Finishes</a>
+          <a href="#services" data-i18n="svc5.title">Renovation</a>
+          <a href="#services" data-i18n="svc6.title">Home Maintenance</a>
+        </nav>
+
+        <div class="footer-col footer-contact">
+          <h3 class="footer-heading" data-i18n="footer.contactHeading">Get in Touch</h3>
+          <a class="footer-line" href="tel:+212662271092">06&nbsp;62&nbsp;27&nbsp;10&nbsp;92</a>
+          <a class="footer-line" href="tel:+212673325833">06&nbsp;73&nbsp;32&nbsp;58&nbsp;33</a>
+          <a class="footer-line" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project.">WhatsApp</a>
+          <p class="footer-hours" data-i18n="reassure">Replies within the day · 7 days a week</p>
+          <a class="footer-cta" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project."><span data-i18n="cta.getFreeConsultation">Get Free Consultation</span> <span class="cta-arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <span data-i18n="footer.copyright">© 2026 Amine Karouach. All rights reserved.</span>
+        <span class="footer-credit" data-i18n="footer.credit">Interior &amp; Exterior Transformation Studio</span>
+        <a class="footer-toplink" href="#top"><span data-i18n="footer.backToTop">Back to top</span> <span class="cta-arrow" aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Floating WhatsApp -->
+  <a class="float-whatsapp" href="https://wa.me/212662271092?text=Hello%20Amine%2C%20I%20found%20your%20website%20and%20would%20like%20a%20free%20consultation%20for%20my%20home%20project." aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8zm-3.1 4c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.6-.7c.2-.2.2-.4.1-.6L10 8.2c-.2-.4-.4-.4-.6-.4h-.5z"/></svg>
+  </a>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
